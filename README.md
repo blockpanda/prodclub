@@ -146,6 +146,23 @@ Session 是你登录 ChatGPT 后浏览器里的临时登录凭据，仅用于帮
 
 > 更多问题（如开发票、Codex 接码、菲区节点说明、重置雷达等）请直接查看站内完整版：[常见问题 FAQ](https://prodclub.app/faq/)
 
+### 6.ChatGPT 降智，五次重连等解决方案
+
+- 1.绑定2FA
+- 2.电脑时区调成和 jiedian 一致
+- 3.jiedian 开虚拟网卡
+- 4.静置 2-5 天
+
+**如果以上方式还是解决不了，还有一套终极大法**
+**找人工客服**
+注意一定是找人工客服，不管尝试几次，不管用什么方式，只要能接触到人工客服，向他说明问题，大概率是会给你解决的！
+
+**最后注意一点，新注册的 GPT 账户，直接订阅，也非常容易降智，尽量使用个 3-5 天再订阅。**
+
+参考：
+[Codex 降智怎么办？六项可核对的原因与自测方法](https://prodclub.app/guides/codex-jiangzhi/)
+[Codex 重连 5 次怎么办？Reconnecting 5/5 排查顺序](https://prodclub.app/guides/codex-chonglian-5ci/)
+
 ---
 
 ## 关于 ProdClub
