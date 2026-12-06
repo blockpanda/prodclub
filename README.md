@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://prodclub.app/"><strong>官网首页</strong></a> ·
-  <a href="https://prodclub.app/gh/"><strong>GitHub 专属优惠（码 2RPK84）</strong></a> ·
+  <a href="https://prodclub.ai/r/2RPK84"><strong>GPT Plus/Pro 开通页（最高优惠码 2RPK84）</strong></a> ·
   <a href="https://prodclub.app/guides/">AI 教程</a> ·
   <a href="https://prodclub.app/tools/">AI 工具</a> ·
   <a href="https://prodclub.app/skills/">Skill 目录</a> ·
@@ -30,7 +30,7 @@
 
 | 站点板块 | 提供什么 | 直达入口 |
 | --- | --- | --- |
-| **GPT 个人号直充** | ChatGPT Plus / Pro 充到**你自己的账号**，支付宝 / USDT 支付，一卡一充、全程质保、升级退差价、开通进度实时可见、未开通随时退 | [GitHub 专属优惠页（码 `2RPK84`）](https://prodclub.app/gh/) |
+| **GPT 个人号直充** | ChatGPT Plus / Pro 充到**你自己的账号**，支付宝 / USDT 支付，一卡一充、全程质保、升级退差价、开通进度实时可见、未开通随时退 | [GPT Plus/Pro 开通页（最高优惠码 `2RPK84`）](https://prodclub.ai/r/2RPK84) |
 | **AI 教程中心** | 覆盖账号注册、订阅开通、账号安全、疑难排错，以及 **Codex CLI / MCP / Skill** 全套实战教程 | [查看全部教程](https://prodclub.app/guides/) |
 | **AI 工具 & Skill 目录** | 持续整理的实用 AI 工具、编码 Agent、MCP 服务与开箱即用的 Agent Skill | [工具目录](https://prodclub.app/tools/) · [Skill 目录](https://prodclub.app/skills/) |
 | **AI 动态与周报** | 跟踪 ChatGPT、Codex、Claude、Gemini、Grok 重要更新与每周精选 | [AI 动态](https://prodclub.app/updates/) · [AI 周报](https://prodclub.app/weekly/) |
@@ -50,6 +50,8 @@
 
 **2.新注册的 GPT 账号不要直接开订阅，先绑定2FA，梯子开虚拟网卡模式（tun)，调整电脑时区和节点时区一致，使用免费版 3-7 天，再根据需求订阅。这样可以极大的降低风控降智的概率**
 
+**3.请先保存好 GH 专属优惠码最高优惠码 `2RPK84` 比直接购买更优惠**
+
 ### 准备条件
 
 - 一个**自己注册的 ChatGPT 个人账号**（切勿买卖他人账号；还没注册可先看 [ChatGPT 注册教程](https://prodclub.app/guides/chatgpt-zhuce/)）。
@@ -61,7 +63,6 @@
 
 [![Prodclub 无海外卡订阅 GPT Plus 教程](videos/bilibili-cover.jpg)](https://www.bilibili.com/video/BV1qH456BEtc)
 
-[在哔哩哔哩观看完整视频教程](https://www.bilibili.com/video/BV1qH456BEtc)
 
 ---
 
@@ -69,11 +70,11 @@
 
 #### 第一步：进入 GitHub 专属优惠入口，选择订阅档位「注意保存优惠码2RPK84，可重复使用，永久有效」
 
-打开 GitHub 专属页面 **[https://prodclub.app/gh/](https://prodclub.app/gh/)**（已内置专属优惠码 **`2RPK84`**），核对价格与售后条款后前往下单：
+打开 GitHub 专属优惠页面 **[https://prodclub.ai/r/2RPK84](https://prodclub.ai/r/2RPK84)**（已内置专属优惠码 **`2RPK84`**），核对价格与售后条款后前往下单：
 
 ![](original-assets/IossbhVY2otqINxGaZScRD6InRh.jpg)
 
-选择需要的套餐档位（下图以 Pro 5x 为例；**菲区 Plus 升级 Pro 可联系客服退差价**）：
+选择需要的套餐档位（下图以 Pro 5x 的原价为例；**菲区 Plus 升级 Pro 可联系客服退差价**）：
 
 ![](original-assets/JRmubpZxQoqsmJx7ES2ckF14nhd.jpg)
 
@@ -173,7 +174,7 @@ ProdClub 由做互联网产品的人发起。我们按做产品的标准来做�
 - **过程透明**：开通进度实时可见，不用干等客服回复
 - **规则前置**：售后天数、可开与不可开范围，下单前全部写清楚
 
-已服务 **10000+** 位用户 · 官网：**[prodclub.app](https://prodclub.app/)** · 客服微信：`_0xpanda`
+已服务 **10000+** 位用户 · 官网：**[prodclub.app](https://prodclub.app/gh)** · 客服微信：`_0xpanda`
 
 <p align="center">
   <img src="testimonials.jpg" alt="客户真实评价：ProdClub UI 做得特别好、流程丝滑、比代充更专业" width="100%" />
